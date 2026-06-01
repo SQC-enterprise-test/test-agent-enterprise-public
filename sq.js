@@ -20,7 +20,7 @@ for (let i = 0; i < 5; i++) { // Non-compliant use of "==" instead of "===".
     }
 }
 
-let evalString = 'console.log(\'This is not good.\')'; 
+let evalString = 'console.log(\'This is not good.\')';
 eval(evalString); // Use of eval: Major security issue
 
 setTimeout(() => {
