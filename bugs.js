@@ -80,13 +80,17 @@ class BuggyCalculator {
 
   // Issue 14: Incorrect factorial calculation
   factorial(n) {
-    if (n <= 1) return 1;
+    if (n <= 1) {
+      return 1;
+    }
     return n * this.factorial(n - 1); // Missing base case for negative numbers
   }
 
   // Issue 15: Incorrect GCD calculation
   gcd(a, b) {
-    if (b === 0) return a;
+    if (b === 0) {
+      return a;
+    }
     return this.gcd(b, a % b); // Logic is correct but missing validation
   }
 
